@@ -1,6 +1,6 @@
 {
   "city": "new_york",
-  "generated_at": "2026-11-29T15:17:37.090498Z",
+  "generated_at": "2026-11-30T18:45:35.270815Z",
   "weather": {
     "temperature": 2,
     "condition": "rainy",
@@ -8,8 +8,8 @@
     "wind_speed_kmh": 20
   },
   "context": {
-    "time_of_day": "afternoon",
-    "day_type": "weekend"
+    "time_of_day": "evening",
+    "day_type": "weekday"
   },
   "recommendations": [
     {
@@ -18,7 +18,7 @@
       "description": "Watch a movie",
       "reasons": [
         "Indoor activity preferred for rainy weather",
-        "Perfect weekend activity"
+        "Popular evening activity"
       ]
     },
     {
@@ -27,7 +27,17 @@
       "description": "Dine at a local restaurant",
       "reasons": [
         "Indoor activity preferred for rainy weather",
-        "Perfect weekend activity"
+        "Popular evening activity"
+      ]
+    },
+    {
+      "name": "cafe",
+      "score": 100,
+      "description": "Relax at a cozy caf\u00e9",
+      "reasons": [
+        "Indoor activity preferred for rainy weather",
+        "Popular evening activity",
+        "Good weekday activity"
       ]
     },
     {
@@ -47,6 +57,15 @@
       ]
     },
     {
+      "name": "yoga",
+      "score": 90,
+      "description": "Yoga session",
+      "reasons": [
+        "Indoor activity preferred for rainy weather",
+        "Good weekday activity"
+      ]
+    },
+    {
       "name": "gaming",
       "score": 85,
       "description": "Video games or board games",
@@ -58,22 +77,6 @@
       "name": "museum",
       "score": 80,
       "description": "Explore art and culture",
-      "reasons": [
-        "Indoor activity preferred for rainy weather"
-      ]
-    },
-    {
-      "name": "yoga",
-      "score": 80,
-      "description": "Yoga session",
-      "reasons": [
-        "Indoor activity preferred for rainy weather"
-      ]
-    },
-    {
-      "name": "cafe",
-      "score": 75,
-      "description": "Relax at a cozy caf\u00e9",
       "reasons": [
         "Indoor activity preferred for rainy weather"
       ]
