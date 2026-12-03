@@ -1,6 +1,6 @@
 {
   "city": "new_york",
-  "generated_at": "2026-12-02T01:42:44.369954Z",
+  "generated_at": "2026-12-03T06:39:02.338066Z",
   "weather": {
     "temperature": 2,
     "condition": "rainy",
@@ -8,42 +8,33 @@
     "wind_speed_kmh": 20
   },
   "context": {
-    "time_of_day": "evening",
+    "time_of_day": "morning",
     "day_type": "weekday"
   },
   "recommendations": [
     {
-      "name": "cinema",
+      "name": "running",
       "score": 100,
-      "description": "Watch a movie",
+      "description": "Morning or evening jog",
       "reasons": [
         "Indoor activity preferred for rainy weather",
-        "Popular evening activity"
+        "Ideal morning activity"
       ]
     },
     {
-      "name": "restaurant",
+      "name": "yoga",
       "score": 100,
-      "description": "Dine at a local restaurant",
+      "description": "Yoga session",
       "reasons": [
         "Indoor activity preferred for rainy weather",
-        "Popular evening activity"
-      ]
-    },
-    {
-      "name": "cafe",
-      "score": 100,
-      "description": "Relax at a cozy caf\u00e9",
-      "reasons": [
-        "Indoor activity preferred for rainy weather",
-        "Popular evening activity",
+        "Ideal morning activity",
         "Good weekday activity"
       ]
     },
     {
-      "name": "running",
-      "score": 95,
-      "description": "Morning or evening jog",
+      "name": "restaurant",
+      "score": 90,
+      "description": "Dine at a local restaurant",
       "reasons": [
         "Indoor activity preferred for rainy weather"
       ]
@@ -57,9 +48,17 @@
       ]
     },
     {
-      "name": "yoga",
-      "score": 90,
-      "description": "Yoga session",
+      "name": "cinema",
+      "score": 85,
+      "description": "Watch a movie",
+      "reasons": [
+        "Indoor activity preferred for rainy weather"
+      ]
+    },
+    {
+      "name": "cafe",
+      "score": 85,
+      "description": "Relax at a cozy caf\u00e9",
       "reasons": [
         "Indoor activity preferred for rainy weather",
         "Good weekday activity"
