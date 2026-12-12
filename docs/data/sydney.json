@@ -1,6 +1,6 @@
 {
   "city": "sydney",
-  "generated_at": "2026-12-11T23:03:14.987877Z",
+  "generated_at": "2026-12-12T21:49:31.688508Z",
   "weather": {
     "temperature": 26,
     "condition": "sunny",
@@ -9,9 +9,49 @@
   },
   "context": {
     "time_of_day": "evening",
-    "day_type": "weekday"
+    "day_type": "weekend"
   },
   "recommendations": [
+    {
+      "name": "restaurant",
+      "score": 100,
+      "description": "Dine at a local restaurant",
+      "reasons": [
+        "Nice weather available outside",
+        "Popular evening activity",
+        "Perfect weekend activity"
+      ]
+    },
+    {
+      "name": "hiking",
+      "score": 95,
+      "description": "Explore nature trails",
+      "reasons": [
+        "Perfect sunny weather for outdoor activities",
+        "Limited daylight for outdoor activities",
+        "Perfect weekend activity"
+      ]
+    },
+    {
+      "name": "cinema",
+      "score": 95,
+      "description": "Watch a movie",
+      "reasons": [
+        "Nice weather available outside",
+        "Popular evening activity",
+        "Perfect weekend activity"
+      ]
+    },
+    {
+      "name": "picnic",
+      "score": 90,
+      "description": "Enjoy outdoor meal with friends",
+      "reasons": [
+        "Perfect sunny weather for outdoor activities",
+        "Limited daylight for outdoor activities",
+        "Perfect weekend activity"
+      ]
+    },
     {
       "name": "beach",
       "score": 90,
@@ -31,58 +71,21 @@
       ]
     },
     {
-      "name": "restaurant",
-      "score": 85,
-      "description": "Dine at a local restaurant",
-      "reasons": [
-        "Nice weather available outside",
-        "Popular evening activity"
-      ]
-    },
-    {
-      "name": "hiking",
-      "score": 80,
-      "description": "Explore nature trails",
-      "reasons": [
-        "Perfect sunny weather for outdoor activities",
-        "Limited daylight for outdoor activities"
-      ]
-    },
-    {
-      "name": "cinema",
-      "score": 80,
-      "description": "Watch a movie",
-      "reasons": [
-        "Nice weather available outside",
-        "Popular evening activity"
-      ]
-    },
-    {
-      "name": "cafe",
-      "score": 80,
-      "description": "Relax at a cozy caf\u00e9",
-      "reasons": [
-        "Nice weather available outside",
-        "Popular evening activity",
-        "Good weekday activity"
-      ]
-    },
-    {
-      "name": "picnic",
-      "score": 75,
-      "description": "Enjoy outdoor meal with friends",
-      "reasons": [
-        "Perfect sunny weather for outdoor activities",
-        "Limited daylight for outdoor activities"
-      ]
-    },
-    {
       "name": "park_walk",
       "score": 70,
       "description": "Stroll through a scenic park",
       "reasons": [
         "Perfect sunny weather for outdoor activities",
         "Limited daylight for outdoor activities"
+      ]
+    },
+    {
+      "name": "cafe",
+      "score": 70,
+      "description": "Relax at a cozy caf\u00e9",
+      "reasons": [
+        "Nice weather available outside",
+        "Popular evening activity"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "city": "paris",
-  "generated_at": "2026-12-11T23:03:14.987013Z",
+  "generated_at": "2026-12-12T21:49:31.687603Z",
   "weather": {
     "temperature": 8,
     "condition": "cloudy",
@@ -9,32 +9,33 @@
   },
   "context": {
     "time_of_day": "evening",
-    "day_type": "weekday"
+    "day_type": "weekend"
   },
   "recommendations": [
     {
-      "name": "restaurant",
-      "score": 95,
-      "description": "Dine at a local restaurant",
+      "name": "cinema",
+      "score": 100,
+      "description": "Watch a movie",
       "reasons": [
-        "Popular evening activity"
+        "Popular evening activity",
+        "Perfect weekend activity"
       ]
     },
     {
-      "name": "cinema",
-      "score": 90,
-      "description": "Watch a movie",
+      "name": "restaurant",
+      "score": 100,
+      "description": "Dine at a local restaurant",
       "reasons": [
-        "Popular evening activity"
+        "Popular evening activity",
+        "Perfect weekend activity"
       ]
     },
     {
       "name": "cafe",
-      "score": 90,
+      "score": 80,
       "description": "Relax at a cozy caf\u00e9",
       "reasons": [
-        "Popular evening activity",
-        "Good weekday activity"
+        "Popular evening activity"
       ]
     },
     {
@@ -54,14 +55,6 @@
       ]
     },
     {
-      "name": "yoga",
-      "score": 75,
-      "description": "Yoga session",
-      "reasons": [
-        "Good weekday activity"
-      ]
-    },
-    {
       "name": "gaming",
       "score": 70,
       "description": "Video games or board games",
@@ -78,19 +71,30 @@
       ]
     },
     {
+      "name": "yoga",
+      "score": 65,
+      "description": "Yoga session",
+      "reasons": [
+        "Suitable for current weather"
+      ]
+    },
+    {
+      "name": "hiking",
+      "score": 55,
+      "description": "Explore nature trails",
+      "reasons": [
+        "Cloudy weather slightly reduces outdoor appeal",
+        "Cool temperature (8\u00b0C)",
+        "Limited daylight for outdoor activities",
+        "Perfect weekend activity"
+      ]
+    },
+    {
       "name": "swimming",
       "score": 55,
       "description": "Swim at a pool or beach",
       "reasons": [
         "Cold (8\u00b0C) for water activities"
-      ]
-    },
-    {
-      "name": "reading",
-      "score": 50,
-      "description": "Read at home or library",
-      "reasons": [
-        "Suitable for current weather"
       ]
     }
   ]
