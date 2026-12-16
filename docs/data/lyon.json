@@ -1,6 +1,6 @@
 {
   "city": "lyon",
-  "generated_at": "2026-12-16T02:03:01.872359Z",
+  "generated_at": "2026-12-16T16:52:57.161302Z",
   "weather": {
     "temperature": 6,
     "condition": "rainy",
@@ -8,42 +8,22 @@
     "wind_speed_kmh": 15
   },
   "context": {
-    "time_of_day": "evening",
+    "time_of_day": "afternoon",
     "day_type": "weekday"
   },
   "recommendations": [
     {
-      "name": "cinema",
-      "score": 100,
-      "description": "Watch a movie",
+      "name": "running",
+      "score": 95,
+      "description": "Morning or evening jog",
       "reasons": [
-        "Indoor activity preferred for rainy weather",
-        "Popular evening activity"
+        "Indoor activity preferred for rainy weather"
       ]
     },
     {
       "name": "restaurant",
-      "score": 100,
+      "score": 90,
       "description": "Dine at a local restaurant",
-      "reasons": [
-        "Indoor activity preferred for rainy weather",
-        "Popular evening activity"
-      ]
-    },
-    {
-      "name": "cafe",
-      "score": 100,
-      "description": "Relax at a cozy caf\u00e9",
-      "reasons": [
-        "Indoor activity preferred for rainy weather",
-        "Popular evening activity",
-        "Good weekday activity"
-      ]
-    },
-    {
-      "name": "running",
-      "score": 95,
-      "description": "Morning or evening jog",
       "reasons": [
         "Indoor activity preferred for rainy weather"
       ]
@@ -60,6 +40,23 @@
       "name": "yoga",
       "score": 90,
       "description": "Yoga session",
+      "reasons": [
+        "Indoor activity preferred for rainy weather",
+        "Good weekday activity"
+      ]
+    },
+    {
+      "name": "cinema",
+      "score": 85,
+      "description": "Watch a movie",
+      "reasons": [
+        "Indoor activity preferred for rainy weather"
+      ]
+    },
+    {
+      "name": "cafe",
+      "score": 85,
+      "description": "Relax at a cozy caf\u00e9",
       "reasons": [
         "Indoor activity preferred for rainy weather",
         "Good weekday activity"
